@@ -43,6 +43,17 @@
     - ilarvne@proton.me
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: regname
+  visiblename: regname
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: Mass renamer TUI written in Rust
+  maintainers:
+    - ilarvne@proton.me
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: regname
   visiblename: regname
